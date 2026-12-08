@@ -6,9 +6,8 @@ import type { Project } from "@/types/content";
  * 2025 to November 2026), credited as "En equipo en Kobler y Asociados": the agents are
  * the agency's work for its clients, not Kevin's own projects nor a partnership, and
  * each role says what Kevin built himself. Both are in production (Kevin, 12
- * October 2026; start dates unknown, so no status note). Neorgana, also team work there,
- * has its own file (neorgana-agent.ts) because its case study is longer. Sources: Kevin's CV and the
- * n8n workflows of each client, read as they were up to August 2026. No client data,
+ * October 2026; start dates unknown, so no status note). Sources: Kevin's CV and the n8n
+ * workflows of each client, read as they were up to August 2026. No client data,
  * credentials or internal links.
  */
 export const koblerProjects: Project[] = [
@@ -25,7 +24,6 @@ export const koblerProjects: Project[] = [
     context: sameInEveryLanguage("Kobler y Asociados"),
     status: "in-production",
     kind: "ai-automation",
-    // Off the home page since 3 November 2026 (Kevin): Neorgana is the featured agent.
     isFeatured: false,
     teamSetup: "team",
     tagline: {
