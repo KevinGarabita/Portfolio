@@ -71,30 +71,6 @@ export const workExperience: WorkExperience[] = [
         projectSlug: "motosureste-suzuki-agent",
       },
       {
-        client: "Neorgana",
-        keywords: [
-          {
-            es: "Enrutamiento de pacientes",
-            en: "Patient routing",
-            pt: "Encaminhamento de pacientes",
-            fr: "Orientation des patients",
-          },
-          {
-            es: "Seguimiento automático",
-            en: "Automatic follow-up",
-            pt: "Acompanhamento automático",
-            fr: "Suivi automatique",
-          },
-        ],
-        result: {
-          es: "Cada paciente llega al consultor adecuado y el seguimiento sale solo al terminar la consulta por Zoom.",
-          en: "Each patient reaches the right consultant, and the follow-up goes out on its own when the Zoom consultation ends.",
-          pt: "Cada paciente chega ao consultor certo, e o acompanhamento sai automaticamente ao fim da consulta pelo Zoom.",
-          fr: "Chaque patient est orienté vers le bon consultant, et le suivi part tout seul à la fin de la consultation sur Zoom.",
-        },
-        projectSlug: "neorgana-agent",
-      },
-      {
         client: "Lamau Beach",
         keywords: [
           {
