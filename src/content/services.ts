@@ -62,7 +62,6 @@ export const services: Service[] = [
     ],
     exampleSlugs: [
       "motosureste-suzuki-agent",
-      "neorgana-agent",
       "lamau-beach-automation",
     ],
   },
@@ -100,7 +99,7 @@ export const services: Service[] = [
         fr: "Des suivis qui partent tout seuls au bon moment",
       },
     ],
-    exampleSlugs: ["motosureste-suzuki-agent", "neorgana-agent"],
+    exampleSlugs: ["motosureste-suzuki-agent"],
   },
   {
     id: "custom-web-applications",

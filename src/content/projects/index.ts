@@ -4,7 +4,6 @@ import { controltecPestControlCrm } from "./controltec-pest-control-crm";
 import { fieldReportManager } from "./field-report-manager";
 import { fumigacionesControltecWebsite } from "./fumigaciones-controltec-website";
 import { koblerProjects } from "./kobler";
-import { neorganaAgent } from "./neorgana-agent";
 import { workshopWeb } from "./workshop-web";
 
 /** A Kobler case study by its slug; the build fails if there is none. */
@@ -27,7 +26,6 @@ export const projects: Project[] = [
   fumigacionesControltecWebsite,
   koblerProject("motosureste-suzuki-agent"),
   controltecPestControlCrm,
-  neorganaAgent,
   fieldReportManager,
   koblerProject("lamau-beach-automation"),
 ];
